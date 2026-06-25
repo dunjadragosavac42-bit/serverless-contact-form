@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serverless kontakt forma</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="contact-card">
+        <div class="header">
+          <p class="tag">Google Cloud Functions</p>
+          <h1>Kontakt forma</h1>
+          <p class="description">
+            Popunite formu i pošaljite poruku. Podaci se šalju serverless
+            funkciji koja validira unos i vraća odgovor.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Ime i prezime</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Unesite ime i prezime"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail adresa</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="primer@email.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Poruka</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Unesite tekst poruke"
+            ></textarea>
+          </div>
+
+          <button type="submit" id="submitButton">Pošalji poruku</button>
+        </form>
+
+        <div id="responseBox" class="response-box hidden"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
